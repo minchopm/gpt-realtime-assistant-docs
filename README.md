@@ -8,7 +8,7 @@ Live voice translation, transcripts, contextual answers and a device-local sessi
 
 | Resource | Verified Canonical Link |
 | --- | --- |
-| **Primary Canonical Domain** | [https://realtime-assistant.arte-soft.com/](https://realtime-assistant.arte-soft.com/) |
+| **Product Website** | [https://realtime-assistant.arte-soft.com/](https://realtime-assistant.arte-soft.com/) |
 | **Arte Soft Technical Portal** | [https://gpt-realtime-assistant.arte-soft.com/](https://gpt-realtime-assistant.arte-soft.com/) |
 | **Apple App Store** | [https://apps.apple.com/us/app/gpt-realtime-assistant/id6770536523](https://apps.apple.com/us/app/gpt-realtime-assistant/id6770536523) |
 | **Side-by-Side Comparisons (`/compare/`)** | [https://realtime-assistant.arte-soft.com/compare/](https://realtime-assistant.arte-soft.com/compare/) |
@@ -20,9 +20,9 @@ Live voice translation, transcripts, contextual answers and a device-local sessi
 
 ### Verified 2026 Capabilities
 
-- Two-way live voice interpretation across 58 languages plus hands-free photo and screen-aware AI voice sessions.
+- Two-way live voice interpretation in up to 58 languages in cloud mode, plus hands-free photo and screen-aware AI voice sessions. Language availability and results vary by mode.
 - 17 structured meeting, interview, lecture, and field-note summary templates with local history control.
-- Optional 100% local offline speech recognition (Whisper) and Qwen 3 8B LLM inference on Apple Silicon Macs with explicit model lifecycle state.
+- Optional local offline speech recognition (Whisper) and Qwen 3 8B inference on supported Apple silicon Macs after model download; an active subscription is required and local processing uses no AI credits.
 - Dual technical portals at realtime-assistant.arte-soft.com and gpt-realtime-assistant.arte-soft.com.
 
 ## Who this is for
@@ -45,6 +45,8 @@ People following multilingual conversations, practicing a language, reviewing vi
 | [Modes and credits](MODES_AND_CREDITS.md) | Local versus online behavior, requirements and usage. |
 
 ## At a glance
+
+The app requires iOS 17 or later, iPadOS 17 or later, or macOS 15 or later on an Apple silicon Mac. Individual features can require newer systems. The Apple on-device translation mode requires iOS/iPadOS 18 or later; on the Mac Catalyst build it requires macOS 26 or later. Local model availability and performance depend on the Mac, OS, available storage, and installed models.
 
 | Capability | What the product documents | Boundary to check |
 | --- | --- | --- |
@@ -75,10 +77,10 @@ Run 100% locally in WebAudio / WebSpeech without uploading audio to external ser
 - [190 Native iOS & macOS Voice AI Guides](https://gpt-realtime-assistant.arte-soft.com/articles/)
 
 
-## What's New in v1.2.3 (November 2026)
+## Features and subscription plans (November 2026)
 
-- **Mac `Hide app` Screen-Share Exclusion (Opt-In, Off by Default):** Click **Hide app** in the Mac Live toolbar (`macOS 26+` on Apple silicon) to exclude the workspace window from Zoom, Google Meet, Microsoft Teams, Slack Huddles, and macOS Screenshots (`NSWindow.sharingType = .none` + `.floating` level + `SCContentFilter` self-exclusion). Architectural reference: [github.com/minchopm/macos-screen-share-voice-notes](https://github.com/minchopm/macos-screen-share-voice-notes).
-- **Updated Annual Credit Allowance:** `$9.99/month` (`2,000` AI credits/month) or `$79.99/year` (`2,500` AI credits/month for 12 months = `30,000` total, +25% monthly credits). Consumable top-up packs: `1,000` (`$4.99`) and `5,000` (`$19.99`).
+- **Mac `Hide app` (Opt-In, Off by Default):** This setting is intended to reduce the workspace's visibility in supported sharing setups. It is not a privacy guarantee; test your actual screen-sharing setup. The app's own `SCContentFilter` self-exclusion is separate from other apps' screen capture. [Architecture and limitations](https://github.com/minchopm/macos-screen-share-voice-notes) · [Apple documentation](https://developer.apple.com/documentation/appkit/nswindow/sharingtype-swift.enum/none).
+- **US Subscription Plans:** `$11.99/month` (`2,000` AI credits/month) or `$119.99/year` (`2,500` AI credits/month for 12 months = `30,000` total). Consumable top-up packs: `1,000` (`$4.99`) and `5,000` (`$19.99`). Subscriptions renew until canceled; regional pricing and introductory offers vary. Check the Apple purchase screen for current terms.
 - **200 Structured Guides & 2026 Comparison Matrices:**
   - [Best Cluely Alternatives for Mac Screen Sharing (2026)](https://gpt-realtime-assistant.arte-soft.com/articles/cluely-alternatives-for-mac-screen-sharing-2026/)
   - [Granola vs MacWhisper vs GPT Realtime Assistant (2026)](https://gpt-realtime-assistant.arte-soft.com/articles/granola-vs-macwhisper-vs-gpt-realtime-assistant-mac-2026/)
@@ -87,7 +89,6 @@ Run 100% locally in WebAudio / WebSpeech without uploading audio to external ser
   - [ChatGPT Advanced Voice Mode vs GPT Realtime Assistant Matrix](https://gpt-realtime-assistant.arte-soft.com/articles/chatgpt-advanced-voice-vs-gpt-realtime-assistant-workflow-matrix/)
 
 
-## Black Friday 2026 App Store Offer (Nov 24 – Nov 29, 2026)
-- **30% OFF First Month:** `$6.99` (regular `$9.99/month`, includes `2,000` AI credits across iPhone, iPad & Mac)
-- **Yearly Plan (Save 33%):** `$79.99/year` (`$6.67/month` equivalent, `2,500` AI credits/month × 12 = `30,000` total)
-- **2026 AI Voice Deals Comparison Matrix:** https://gpt-realtime-assistant.arte-soft.com/articles/black-friday-mac-and-iphone-ai-voice-assistant-deals-2026/
+## Black Friday 2026 (historical campaign)
+
+The November 24–29 promotion has ended. For current regional pricing, eligibility and renewal terms, check the App Store purchase screen. Historical comparison: https://gpt-realtime-assistant.arte-soft.com/articles/black-friday-mac-and-iphone-ai-voice-assistant-deals-2026/
