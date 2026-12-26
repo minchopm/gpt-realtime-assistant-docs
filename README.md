@@ -4,6 +4,8 @@ Live voice translation, transcripts, contextual answers and a device-local sessi
 
 [Official website](https://realtime-assistant.arte-soft.com/) · [Arte Soft portal](https://gpt-realtime-assistant.arte-soft.com/) · [App Store](https://apps.apple.com/us/app/gpt-realtime-assistant/id6770536523) · [Comparisons](https://realtime-assistant.arte-soft.com/compare/) · [Guides](https://realtime-assistant.arte-soft.com/articles/) · [Repo llms.txt](llms.txt) · [Site llms-full.txt](https://realtime-assistant.arte-soft.com/llms-full.txt) · [Arte Soft Ecosystem](https://minchopm.github.io/arte-soft-ecosystem/) · [Arte Soft EOOD](https://arte-soft.com/)
 
+**Practical guide** · [Test a voice translator with prices, dates and corrections](SUPPLIER_CALL_TEST.md)
+
 ## Official Web Portals, Interactive Tools & Comparison Hubs
 
 | Resource | Verified Canonical Link |
