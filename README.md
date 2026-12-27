@@ -6,6 +6,18 @@ Live voice translation, transcripts, contextual answers and a device-local sessi
 
 **Practical guide** · [Test a voice translator with prices, dates and corrections](SUPPLIER_CALL_TEST.md)
 
+<!-- detail-guides:start -->
+## Short guides to one feature each
+
+- [Should I use Apple Speech or OpenAI to turn speech into text?](guides/apple-speech.md)
+- [How do I know what an AI meeting review will cost before I send it?](guides/astra-maximum-cost.md)
+- [Can a live translator work out which language someone is speaking?](guides/auto-detect.md)
+- [Can a meeting assistant save the slide that shows my next task?](guides/detected-moments.md)
+- [How do I make a live transcript easier to read?](guides/easier-to-read.md)
+- [Do I need a second subscription to use GPT Realtime Assistant on my Mac?](guides/one-subscription-mac.md)
+- [How do I tell a meeting assistant who is in the room and what I need?](guides/roles-instructions.md)
+<!-- detail-guides:end -->
+
 ## Official Web Portals, Interactive Tools & Comparison Hubs
 
 | Resource | Verified Canonical Link |
